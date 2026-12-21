@@ -1,0 +1,9 @@
+.menu-cat { font-family: Raleway, sans-serif; text-transform: uppercase; font-size: 1rem; letter-spacing: .1em; margin: 1.5rem 0 .75rem; }
+.list-hours { max-width: 32rem; }
+.plat { margin: 0; } .plat img { aspect-ratio: 1; object-fit: cover; width: 100%; }
+.plat figcaption { text-align: center; color: #fff; font-family: Raleway, sans-serif; font-weight: 700; margin-top: .5rem; text-shadow: 0 1px 3px rgba(0,0,0,.8); }
+.list-hours-item .ms-auto { white-space: nowrap; padding-left: 1rem; }
+.footer { padding-bottom: 5rem !important; }
+.whatsapp-btn { position: fixed; right: 1rem; bottom: 1rem; z-index: 1000; background: #25d366; color: #fff; font-weight: 700;
+  padding: .8rem 1.2rem; border-radius: 2rem; text-decoration: none; box-shadow: 0 4px 12px rgba(0,0,0,.3); }
+.whatsapp-btn:hover { color: #fff; background: #1ebe57; }
